@@ -1,0 +1,119 @@
+{
+  "documents": [
+    {
+      "code": "CDcxcxc",
+      "title": "CSDSs",
+      "category": "IT",
+      "status": "INACTIVE",
+      "createdBy": "Quang ke",
+      "id": "1"
+    },
+    {
+      "id": "2",
+      "code": "quang Ke11",
+      "title": "quang Ke",
+      "category": "HRcx",
+      "status": "Draft",
+      "createdBy": "John",
+      "createdDate": "2026-07-06"
+    },
+    {
+      "id": "3",
+      "code": "DOC003",
+      "title": "IT Security",
+      "category": "IT",
+      "status": "Published",
+      "createdBy": "Alice",
+      "createdDate": "2026-07-05"
+    },
+    {
+      "id": "4",
+      "code": "DOC003",
+      "title": "IT Security",
+      "category": "IT",
+      "status": "Published",
+      "createdBy": "Alice",
+      "createdDate": "2026-07-05"
+    },
+    {
+      "id": "5",
+      "code": "Tesst",
+      "title": "IT Security",
+      "category": "IT",
+      "status": "Published",
+      "createdBy": "Alice",
+      "createdDate": "2026-07-05"
+    },
+    {
+      "id": "6",
+      "code": "DOC003",
+      "title": "IT Security",
+      "category": "IT",
+      "status": "Published",
+      "createdBy": "Alice",
+      "createdDate": "2026-07-05"
+    },
+    {
+      "id": "7",
+      "code": "DOC003",
+      "title": "IT Security",
+      "category": "IT",
+      "status": "Published",
+      "createdBy": "Alice",
+      "createdDate": "2026-07-05"
+    },
+    {
+      "id": "8",
+      "code": "DOC003",
+      "title": "IT Security",
+      "category": "IT",
+      "status": "Published",
+      "createdBy": "Alice",
+      "createdDate": "2026-07-05"
+    },
+    {
+      "id": "9",
+      "code": "DOC003",
+      "title": "IT Security",
+      "category": "IT",
+      "status": "Published",
+      "createdBy": "Alice",
+      "createdDate": "2026-07-05"
+    },
+    {
+      "id": "10",
+      "code": "DOC003",
+      "title": "IT Security",
+      "category": "IT",
+      "status": "Published",
+      "createdBy": "Alice",
+      "createdDate": "2026-07-05"
+    },
+    {
+      "id": "11",
+      "code": "DOC003",
+      "title": "IT Security",
+      "category": "IT",
+      "status": "Published",
+      "createdBy": "Alice",
+      "createdDate": "2026-07-05"
+    },
+    {
+      "code": "Test",
+      "title": "Test",
+      "category": "IT",
+      "status": "ACTIVE",
+      "createdBy": "QUang",
+      "id": "lEpN6bDXVR4"
+    },
+    {
+      "code": "Test",
+      "title": "Test",
+      "category": "IT",
+      "status": "ACTIVE",
+      "createdBy": "Quang",
+      "id": "Ck4lo7GUbMA"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

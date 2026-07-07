@@ -1,0 +1,25 @@
+.toolbar {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 20px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.search {
+  width: 300px;
+}
+
+.search {
+  padding: 8px 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  height: 40px;
+}
+
+.selectBox {
+  padding: 8px 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  height: 40px;
+}
